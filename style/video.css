@@ -1,0 +1,67 @@
+            .thumbnail
+            {   
+                object-fit: cover; /* đảm bảo hình ảnh được cắt đúng tỷ lệ */
+                width : 100%; /* chiều rộng hình ảnh */
+                
+                border-width : 2px; /* độ dày viền hình ảnh */  
+                border-color : red; /* màu viền hình ảnh */
+                border-style : solid; /* kiểu viền hình ảnh */
+                
+            }
+            
+            .Video-content
+            {
+                width : 100%; /* chiều rộng của đoạn văn */
+                font-size : 24px; /* cỡ chữ */
+            }
+            .Video-author,
+            .Video-stats
+            {   margin : 0; /* loại bỏ khoảng cách mặc định của đoạn văn */
+               font-size: 24px;
+               
+            }
+           
+           /* .channel-container {
+            width: 50px;
+           
+            
+            margin-top : 10px; 
+        }*/
+
+        .Video-info {
+            
+            
+            vertical-align: top;
+            margin-left : 10px;
+            
+        }
+        .channel
+        {  margin-top : 10px;
+            
+             vertical-align: top;
+            width: 50px; /* chiều rộng của ảnh đại diện kênh */
+            height: 50px; /* chiều cao của ảnh đại diện kênh */
+            border-radius: 50%; /* làm cho ảnh đại diện kênh có hình tròn */
+            display: inline-block; /* hiển thị ảnh đại diện kênh dưới dạng khối nội tuyến */
+        }
+        .thumbnail-container {
+           margin-bottom :12px;
+           aspect-ratio: 16 / 9;   /* ép khung thành hình video */
+             overflow: hidden;       /* cắt phần dư */
+        }
+        .Video-info-grid
+        {
+            display : grid;
+            grid-template-columns: 50px 1fr; /* định nghĩa hai cột, cột đầu tiên có chiều rộng cố định 50px và cột thứ hai chiếm phần còn lại */
+            column-gap: 10px;
+             margin-top: 10px;
+        }
+        .Video-grid
+        {
+            display : grid;
+            grid-template-columns: 1fr 1fr 1fr; /* định nghĩa ba cột có chiều rộng bằng nhau */
+            row-gap : 20px; /* khoảng cách giữa các hàng */
+             column-gap : 20px; /* khoảng cách giữa các cột */
+             margin-top : 20px; /* khoảng cách phía trên của lưới video */
+            
+        }

@@ -1,0 +1,99 @@
+
+.header
+{   background-color: aliceblue;
+     height : 60px; /* chiều cao của header */
+    display : flex;
+    flex-direction : row;
+    justify-content: space-between; /* căn giữa các phần tử con theo chiều ngang */
+}
+.left-section
+{
+    
+    width : 200px; /* chiều rộng của phần bên trái */
+    display : flex;
+    align-items: center; /* căn giữa các phần tử con theo chiều dọc */
+}
+.hamburger
+{
+    width : 30px; /* chiều rộng của biểu tượng hamburger */
+    margin-left: 20px;
+    margin-right : 10px; /* khoảng cách giữa biểu tượng hamburger và logo YouTube */
+}
+.youtube
+{
+    height : 100px
+}
+.middle-section
+{
+   
+    flex : 1; /* phần giữa chiếm phần còn lại của header */
+    margin-left : 70px; /* khoảng cách giữa phần bên trái và phần giữa */
+    margin-right : 30px; /* khoảng cách giữa phần giữa và phần bên phải */
+    max-width : 500px; /* chiều rộng tối đa của phần giữa */
+    display : flex;
+    align-items: center; /* căn giữa các phần tử con theo chiều dọc */
+}
+.voice img
+{
+    height : 30px; /* chiều cao của nút tìm kiếm bằng giọng nói */
+    
+    
+
+}
+.search img
+{
+    height : 30px; /* chiều cao của nút tìm kiếm */
+    
+    
+ 
+}
+.search
+{
+    margin-right : 10px;
+    margin-left : -1px;
+}
+.search ::placeholder
+{
+    margin  : 0 ;
+    font-size : 150px;
+}
+.Type
+{
+    flex :1;
+    height : 35px;
+    font-size: 24px;
+    padding-left : 10px;
+    border-width : 1px;
+    border-color : gray;
+    border-radius : 2px;
+    box-shadow : inset 1px 2px 5px rgba(0,0,0,0.2); /* tạo hiệu ứng đổ bóng bên trong ô tìm kiếm */
+    /*flex-shrink: 0; ngăn phần tử co lại khi không đủ chỗ */
+    width : 0; /* đặt chiều rộng ban đầu là 0 để nó có thể mở rộng khi cần thiết */
+}
+.Type::placeholder
+{
+    margin  : 0 ;
+    font-size : 20px;
+    margin-bottom : 0;
+}
+.voice {
+    border-radius: 50px;;
+}
+.right-section
+{
+    width : 200px; /* chiều rộng của phần bên phải */
+    display : flex;
+    align-items: center; /* căn giữa các phần tử con theo chiều dọc */
+}
+.bell 
+{
+    height : 30px; /* chiều cao của biểu tượng chuông thông báo */
+    padding-left : 10px;
+}
+.avartar
+{   
+    height :40px; /* chiều cao của ảnh đại diện người dùng */
+    width: 40px; /* chiều rộng của ảnh đại diện người dùng */
+    border-radius : 50%; /* làm cho ảnh đại diện có hình tròn */
+    margin-left : 40px;
+}

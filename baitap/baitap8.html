@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Gmail IOS</title>
+        <style>
+            p
+            {
+                font-family: Roboto, Arial, sans-serif; /* font chữ */
+                margin-top : 0; /* loại bỏ khoảng cách phía trên của đoạn văn */
+                margin-bottom : 0; /* loại bỏ khoảng cách phía dưới của đoạn văn */
+            }
+            body
+            {
+                margin : 0; /* loại bỏ khoảng cách mặc định của trình duyệt */
+            }.IOS
+            {
+                margin-left : 30px;
+                margin-right : 30px;
+                border-color : aliceblue;
+                border-style: hidden;
+
+            }
+            .Gmail
+            {
+                display : flex; /* sử dụng flexbox để sắp xếp các phần tử con */
+                align-items : center; /* căn giữa theo chiều dọc */
+                flex-direction: row;
+                padding : 10px; /* khoảng cách giữa nội dung và viền của phần Gmail */
+            }
+            .Inbox
+            {  
+               
+                padding : 10px; /* khoảng cách giữa nội dung và viền của phần Inbox */
+            }
+            .Content
+            {
+                display : flex; /* sử dụng flexbox để sắp xếp các phần tử con */
+                flex-direction : column; /* sắp xếp các phần tử con theo chiều dọc */
+                padding : 10px; /* khoảng cách giữa nội dung và viền của phần Content */
+                flex : 1;
+           
+            }
+            
+            .ST
+            {
+                display : flex; /* sử dụng flexbox để sắp xếp các phần tử con */
+                justify-content : space-between; /* căn đều khoảng cách giữa các phần tử con */
+                width : 100%; /* chiều rộng của phần ST */
+           
+            }
+            .Sender
+            {
+                width : 85%; /* chiều rộng của phần Sender */
+            }
+            .Time 
+            {
+                flex : 1;
+                color : lightgray;
+            }
+            .Subject, .Message
+            {
+                padding : 2px;
+                
+            }
+            .Icon
+            {   display : flex;
+                align-items : left;
+                padding : 10px; /* khoảng cách giữa nội dung và viền của phần Icon */
+            }
+            .avartar
+            {
+                width : 50px; /* chiều rộng của hình ảnh */
+                height : 50px; /* chiều cao của hình ảnh */
+                border-radius : 50%; /* làm cho hình ảnh có dạng tròn */}
+           
+        </style>
+    </head>
+    <body>
+    <div class = "IOS">
+        <div class="Inbox"> 
+            <p>ALL INBOXES</p>
+        </div>
+           
+        <div class = "Gmail">
+            <div class = "Icon">
+                <img  class = "avartar" src="anh4.png">
+            </div>
+            <div class = "Content">
+                  <div class = "ST">
+                <p class = "Sender"> <strong>Chewy Promotions</strong></p>
+                <p class = "Time">10:30 AM</p>
+                
+            
+               
+                </div>
+                <p class = "Subject"> Biggest sale of the year!</p>
+                <p class = "Message"> Save up to 50% on pet supplies. Shop now!</p>
+            </div>
+          
+             
+            
+        </div>
+    </div>
+      
+    </body>
+</html>

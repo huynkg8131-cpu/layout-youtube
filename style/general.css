@@ -1,0 +1,8 @@
+.p{
+    font-family: Roboto, Arial, sans-serif; /* font chữ */
+    margin-top : 0; /* loại bỏ khoảng cách phía trên của đoạn văn */
+    margin-bottom : 0; /* loại bỏ khoảng cách phía dưới của đoạn văn */
+}
+body{
+    margin : 0; /* loại bỏ khoảng cách mặc định của trình duyệt */
+}
